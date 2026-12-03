@@ -1,4 +1,4 @@
-# Google Play: releasing doormutex
+# Google Play: releasing DoorMutex
 
 Everything the Play Console asks for, in the order it asks. The texts and
 graphics are in [`fastlane/metadata/android`](../fastlane/metadata/android)
@@ -70,7 +70,7 @@ store.
 - **Privacy policy:** `https://github.com/padalton/doormutex-android/blob/main/PRIVACY.md`
 - **Ads:** no ads.
 - **App access:** *All or some functionality is restricted.* Instructions for
-  review: "doormutex shows status lights from a doormutex hub, self-hosted
+  review: "DoorMutex shows status lights from a DoorMutex hub, self-hosted
   hardware/software in the user's home network
   (github.com/padalton/doormutex). There are no accounts or logins. Without a
   hub the app shows the pairing screen; the widgets say 'Open the app to
@@ -91,11 +91,11 @@ store.
 - **Advertising ID:** the app does not use it.
 - **Foreground service permissions:** `FOREGROUND_SERVICE_SPECIAL_USE`.
   Declaration text:
-  > Live mode keeps one connection to the user's own doormutex hub open while
+  > Live mode keeps one connection to the user's own DoorMutex hub open while
   > the phone is on Wi-Fi, so the home-screen widgets show the status light
   > (do not disturb / come in) the moment it changes. The user turns it on or
   > off in the settings; a persistent low-priority notification
-  > "doormutex · live" is shown while it runs. On mobile data the service
+  > "DoorMutex · live" is shown while it runs. On mobile data the service
   > stays idle. Deferring the work (WorkManager, at least 15 minutes) would
   > show an outdated state, e.g. "come in" while a video call has started.
 

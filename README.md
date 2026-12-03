@@ -1,7 +1,7 @@
-# doormutex for Android
+# DoorMutex for Android
 
 A native Android app with home-screen widgets that show the state of every
-[doormutex](https://github.com/padalton/doormutex) light at a glance – without
+[DoorMutex](https://github.com/padalton/doormutex) light at a glance – without
 opening anything.
 
 **Status:** milestones 1–4 done; first closed test on Google Play. The original plan – scope, stack,
@@ -37,12 +37,12 @@ what is left is listed below. The hub side
   the main repository's `docs/android.md`). When the hub cannot read a
   calendar (`calendar_problem`, e.g. an expired Google sign-in), a warning
   above the plan says that appointments are missing.
-- Widget "doormutex light" (1×1 up to 2×2), one profile per widget, chosen
+- Widget "DoorMutex light" (1×1 up to 2×2), one profile per widget, chosen
   when it is placed and changeable later; tap opens the profile.
-- Widget "doormutex – all lights" (3×2 and up): one row per profile.
+- Widget "DoorMutex – all lights" (3×2 and up): one row per profile.
 - Live mode (setting, on by default): a foreground service keeps the event
   stream open while the phone is on Wi-Fi, Ethernet or a VPN and redraws the
-  widgets on every change, with a quiet notification "doormutex · live". On
+  widgets on every change, with a quiet notification "DoorMutex · live". On
   mobile data it waits without any traffic. Resumes after a reboot and an
   update. Off, or away from home: WorkManager refreshes every 15 minutes.
 - Stale handling: hub unreachable or data older than twice the refresh

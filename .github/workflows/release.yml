@@ -69,4 +69,4 @@ jobs:
         run: |
           notes=fastlane/metadata/android/en-US/changelogs/$(sed -n 's/.*versionCode = \([0-9]*\).*/\1/p' app/build.gradle.kts).txt
           gh release create "$GITHUB_REF_NAME" dist/*.apk dist/SHA256SUMS \
-            --title "doormutex $VERSION" --notes-file "$notes" --prerelease
+            --title "DoorMutex $VERSION" --notes-file "$notes" --prerelease
