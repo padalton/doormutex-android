@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Status and reason texts match the hub and the Plasma widget (plasmoid/translate in padalton/doormutex). -->
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <string name="app_name" translatable="false">doormutex</string>
+    <string name="app_name" translatable="false">DoorMutex</string>
 
     <string name="status_free">Come in</string>
     <string name="status_working">Working</string>
@@ -81,14 +81,14 @@
     <string name="settings_version">Version %1$s</string>
 
     <!-- Widgets -->
-    <string name="widget_single_name">doormutex light</string>
+    <string name="widget_single_name">DoorMutex light</string>
     <string name="widget_single_description">One light: lamp, status and until when</string>
     <string name="widget_not_paired">Open the app to connect</string>
     <string name="widget_pick_profile">Which light should this widget show?</string>
     <string name="widget_no_hub">Connect the app to your hub first.</string>
 
     <!-- Live mode (foreground service) -->
-    <string name="live_title">doormutex · live</string>
+    <string name="live_title">DoorMutex · live</string>
     <string name="live_connected">Connected to the hub</string>
     <string name="live_waiting">Waiting for the home network</string>
     <string name="live_problem">The hub does not answer as expected</string>
@@ -97,7 +97,7 @@
     <string name="settings_live">Live widgets at home</string>
     <string name="settings_live_text">Keeps a connection to the hub open while the phone is on Wi-Fi, so the widgets change the moment the light does. Shows a quiet notification. Off: the widgets refresh every 15 minutes.</string>
 
-    <string name="widget_all_name">doormutex – all lights</string>
+    <string name="widget_all_name">DoorMutex – all lights</string>
     <string name="widget_all_description">Every light: lamp, name, status and until when</string>
 
     <string name="pair_intro">In the hub\'s web UI, open Settings → Phones and tokens → Add a phone, then scan the QR code.</string>
@@ -127,10 +127,10 @@
     <string name="settings_licences">Open-source licences</string>
     <string name="licences_title">Open-source licences</string>
 
-    <string name="about_title">About doormutex</string>
+    <string name="about_title">About DoorMutex</string>
     <string name="about_dedication_title">For Schnute</string>
     <string name="about_dedication_text">whom I love more than anything. Thank you for giving this nerd the time to build things like this.</string>
-    <string name="about_app">doormutex for Android</string>
+    <string name="about_app">DoorMutex for Android</string>
     <string name="about_tagline">Can I come in? One glance tells.</string>
     <string name="about_links">Links</string>
     <string name="about_website">Website</string>

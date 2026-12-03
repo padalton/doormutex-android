@@ -1,9 +1,9 @@
-# Privacy policy – doormutex for Android
+# Privacy policy – DoorMutex for Android
 
 *Deutsch weiter unten.*
 
-doormutex for Android (`net.padalton.doormutex.android`) shows the state of
-doormutex lights from a doormutex hub that you run yourself in your home
+DoorMutex for Android (`net.padalton.doormutex.android`) shows the state of
+DoorMutex lights from a DoorMutex hub that you run yourself in your home
 network.
 
 ## What the app processes
@@ -27,7 +27,7 @@ nothing.
 ## Permissions
 
 Network access and "nearby devices" (to reach the hub in your home network),
-camera (QR scanner only), notifications (the "doormutex · live" notification
+camera (QR scanner only), notifications (the "DoorMutex · live" notification
 of live mode) and start at boot (to resume live mode).
 
 ## Deleting data
@@ -42,10 +42,10 @@ Questions: <https://github.com/padalton/doormutex-android/issues>
 
 ---
 
-# Datenschutzerklärung – doormutex für Android
+# Datenschutzerklärung – DoorMutex für Android
 
-doormutex für Android (`net.padalton.doormutex.android`) zeigt den Zustand von
-doormutex-Ampeln aus einem doormutex-Hub, den du selbst in deinem Heimnetz
+DoorMutex für Android (`net.padalton.doormutex.android`) zeigt den Zustand von
+DoorMutex-Ampeln aus einem DoorMutex-Hub, den du selbst in deinem Heimnetz
 betreibst.
 
 ## Was die App verarbeitet
@@ -70,7 +70,7 @@ sammeln. Der Entwickler bekommt nichts.
 
 Netzwerk und „Geräte in der Nähe“ (um den Hub im Heimnetz zu erreichen),
 Kamera (nur der QR-Scanner), Benachrichtigungen (die Benachrichtigung
-„doormutex · live“ des Live-Modus) und Start beim Hochfahren (um den
+„DoorMutex · live“ des Live-Modus) und Start beim Hochfahren (um den
 Live-Modus fortzusetzen).
 
 ## Daten löschen

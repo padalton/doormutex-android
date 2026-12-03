@@ -30,7 +30,7 @@ private data class Component(
 /** Everything shipped in the APK, with its licence. Keep in sync with gradle/libs.versions.toml. */
 private val COMPONENTS =
     listOf(
-        Component("doormutex for Android", "padalton – github.com/padalton/doormutex-android", "Apache-2.0"),
+        Component("DoorMutex for Android", "padalton – github.com/padalton/doormutex-android", "Apache-2.0"),
         Component(
             "Android Jetpack: Compose, Material 3, Glance, Navigation, Lifecycle, WorkManager, DataStore, CameraX",
             "The Android Open Source Project",

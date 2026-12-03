@@ -1,6 +1,6 @@
-doormutex ist eine Ampel an der Tür von Homeoffice oder Zimmer: Grün heißt herein, Gelb heißt ich arbeite, Rot heißt bitte nicht stören. Diese App zeigt alle doormutex-Ampeln deines Zuhauses am Handy – direkt am Startbildschirm, ohne etwas zu öffnen.
+DoorMutex ist eine Ampel an der Tür von Homeoffice oder Zimmer: Grün heißt herein, Gelb heißt ich arbeite, Rot heißt bitte nicht stören. Diese App zeigt alle DoorMutex-Ampeln deines Zuhauses am Handy – direkt am Startbildschirm, ohne etwas zu öffnen.
 
-<b>Braucht einen doormutex-Hub</b> in deinem Heimnetz (Open Source: github.com/padalton/doormutex). Ohne Hub hat die App nichts anzuzeigen.
+<b>Braucht einen DoorMutex-Hub</b> in deinem Heimnetz (Open Source: github.com/padalton/doormutex). Ohne Hub hat die App nichts anzuzeigen.
 
 <b>Widgets</b>
 • Eine Ampel (1×1 bis 2×2): Lampe, Status und bis wann

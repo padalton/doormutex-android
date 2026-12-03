@@ -74,13 +74,13 @@
     <string name="settings_forget_text">Entfernt Adresse und Token von diesem Handy. Am Hub bleibt der Token gültig, bis du ihn dort widerrufst.</string>
     <string name="settings_version">Version %1$s</string>
 
-    <string name="widget_single_name">doormutex-Ampel</string>
+    <string name="widget_single_name">DoorMutex-Ampel</string>
     <string name="widget_single_description">Eine Ampel: Lampe, Status und bis wann</string>
     <string name="widget_not_paired">App öffnen und verbinden</string>
     <string name="widget_pick_profile">Welche Ampel soll dieses Widget zeigen?</string>
     <string name="widget_no_hub">Verbinde zuerst die App mit deinem Hub.</string>
 
-    <string name="live_title">doormutex · live</string>
+    <string name="live_title">DoorMutex · live</string>
     <string name="live_connected">Mit dem Hub verbunden</string>
     <string name="live_waiting">Warte aufs Heimnetz</string>
     <string name="live_problem">Der Hub antwortet nicht wie erwartet</string>
@@ -89,7 +89,7 @@
     <string name="settings_live">Widgets zu Hause live</string>
     <string name="settings_live_text">Hält eine Verbindung zum Hub offen, solange das Handy im WLAN ist – die Widgets wechseln, sobald die Ampel wechselt. Zeigt eine unauffällige Benachrichtigung. Aus: Die Widgets aktualisieren sich alle 15 Minuten.</string>
 
-    <string name="widget_all_name">doormutex – alle Ampeln</string>
+    <string name="widget_all_name">DoorMutex – alle Ampeln</string>
     <string name="widget_all_description">Alle Ampeln: Lampe, Name, Status und bis wann</string>
 
     <string name="pair_intro">Öffne in der Web-Oberfläche des Hubs Einstellungen → Handys und Tokens → Handy hinzufügen und scanne den QR-Code.</string>
@@ -119,10 +119,10 @@
     <string name="settings_licences">Open-Source-Lizenzen</string>
     <string name="licences_title">Open-Source-Lizenzen</string>
 
-    <string name="about_title">Über doormutex</string>
+    <string name="about_title">Über DoorMutex</string>
     <string name="about_dedication_title">Für Schnute</string>
     <string name="about_dedication_text">die ich über alles liebe. Danke, dass du dem Nerd die Zeit schenkst, so etwas zu entwickeln.</string>
-    <string name="about_app">doormutex für Android</string>
+    <string name="about_app">DoorMutex für Android</string>
     <string name="about_tagline">Darf ich rein? Ein Blick genügt.</string>
     <string name="about_links">Links</string>
     <string name="about_website">Website</string>

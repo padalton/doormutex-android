@@ -6,6 +6,6 @@
     <circle cx="80" cy="180" r="50" fill="#3A3D44"/>
     <circle cx="80" cy="285" r="50" fill="#1FA84F"/>
   </g>
-  <text x="400" y="235" font-family="sans-serif" font-size="92" font-weight="700" fill="#24262C">doormutex</text>
+  <text x="400" y="235" font-family="sans-serif" font-size="92" font-weight="700" fill="#24262C">DoorMutex</text>
   <text x="404" y="305" font-family="sans-serif" font-size="38" fill="#3A3D44">Can I come in? One glance tells.</text>
 </svg>
